@@ -47,9 +47,8 @@ The project reconstructs the invariant mass of muon pairs, identifies the known 
 
 | File | Description |
 |---|---|
-| `CMS_Dimuon_Analysis_v3.ipynb` | Full analysis notebook (run in Google Colab) |
+| `CMS_Dimuon_Analysis.ipynb` | Full analysis notebook (run in Google Colab) |
 | `dimuon_spectrum.png`, `jpsi_fit.png`, `z_fit.png` | Output plots |
-| `dimuon_results.csv` | Results table |
 
 ## How to run
 Open the notebook in Google Colab and run all cells. The data are downloaded automatically from the CERN Open Data Portal.
